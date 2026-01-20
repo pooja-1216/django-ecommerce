@@ -33,6 +33,5 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-## Where to find Me
-Like Me on [Facebook](https://www.facebook.com/shyam333445/)
-Or visit My [Website](https://shyam999.github.io)
+Clone the Repository
+git clone https://github.com/pooja-1216/your-repository-name.git
