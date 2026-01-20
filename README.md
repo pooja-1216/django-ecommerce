@@ -24,7 +24,7 @@ It provides essential e-commerce functionalities such as product management, sho
 
 ## 🛠 Installation & Setup
 
-### 1️⃣ Clone the Repository
+###  Clone the Repository
 ```sh
 git clone https://github.com/pooja-1216/your-repository-name.git
 
